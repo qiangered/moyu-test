@@ -1,0 +1,114 @@
+:root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: #e9eaed;
+    }
+    .page {
+      position: relative;
+      width: min(375px, 100%);
+    }
+    .artwork {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #fff;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, .18);
+    }
+    .motion-crop { position: absolute; z-index: 1; overflow: hidden; pointer-events: none; }
+    .motion-crop img { position: absolute; max-width: none; box-shadow: none; }
+    .character-motion {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      animation: character-breathe 3.2s ease-in-out infinite;
+    }
+    .character-effects {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      animation: character-breathe 3.2s ease-in-out infinite;
+    }
+    .steam { position: absolute; left: 54%; top: 63.7%; width: 10%; height: 7%; }
+    .steam i {
+      position: absolute; bottom: 0; width: 7px; height: 24px;
+      border-left: 2px solid rgba(255,255,255,.9); border-radius: 50%;
+      opacity: 0; animation: steam-rise 2s ease-out infinite;
+      filter: drop-shadow(0 0 2px rgba(120,90,60,.25));
+    }
+    .steam i:nth-child(1) { left: 5px; animation-delay: 0s; }
+    .steam i:nth-child(2) { left: 16px; animation-delay: .65s; }
+    .steam i:nth-child(3) { left: 27px; animation-delay: 1.3s; }
+    .eyes-part {
+      transform-box: view-box;
+      animation: none;
+    }
+    .fish-part {
+      transform-box: view-box;
+      transform-origin: 110px 438px;
+      animation: fish-live 2.7s ease-in-out infinite;
+    }
+    .hand-part {
+      transform-box: view-box;
+      animation: hand-live 3s ease-in-out infinite;
+    }
+    .arrow-object {
+      position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%;
+      pointer-events: none; overflow: visible;
+      animation: arrow-float 2.4s ease-in-out infinite;
+      filter: drop-shadow(-8px 3px 3px rgba(0,0,0,.24));
+    }
+    .arrow-object.hit { animation: arrow-hit .24s ease-out forwards; }
+    @keyframes arrow-float {
+      0%, 100% { transform: translateY(-2px); }
+      50% { transform: translateY(3px); }
+    }
+    @keyframes character-breathe {
+      0%, 100% { transform: translateY(-2px); }
+      50% { transform: translateY(5px); }
+    }
+    @keyframes steam-rise { 0%{opacity:0;transform:translateY(5px) scale(.8)} 30%{opacity:.85} 100%{opacity:0;transform:translateY(-18px) translateX(3px) scale(1.15)} }
+    @keyframes eyes-look {
+      0%,18%,100% { transform: translate(0,0); }
+      23%,38% { transform: translate(3px,-1px); }
+      43%,62% { transform: translate(-2.5px,1px); }
+      68%,82% { transform: translate(2px,.5px); }
+      88% { transform: translate(0,0); }
+    }
+    @keyframes fish-live {
+      0%,100% { transform: rotate(-1.2deg) translateY(0); }
+      50% { transform: rotate(1.7deg) translateY(-1.5px); }
+    }
+    @keyframes hand-live {
+      0%,100% { transform: translateY(-3px); }
+      50% { transform: translateY(5px); }
+    }
+    @keyframes arrow-hit {
+      0% { transform: translateX(0) scale(1); }
+      55% { transform: translateX(9px) scale(1.04); }
+      100% { transform: translateX(2px) scale(.99); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .character-motion, .character-effects, .arrow-object, .steam i, .eyes-part, .fish-part, .hand-part { animation: none; }
+    }
+    .next-link {
+      position: absolute;
+      left: 72%;
+      top: 78.3%;
+      width: 24%;
+      height: 12.4%;
+      border-radius: 50%;
+      cursor: pointer;
+      z-index: 3;
+    }
+    .next-link:focus-visible {
+      outline: 4px solid #1677ff;
+      outline-offset: 3px;
+    }

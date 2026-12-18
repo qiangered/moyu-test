@@ -1,0 +1,1 @@
+document.querySelector('.retest').onclick=()=>{sessionStorage.clear();location.href='封面.html'};document.querySelector('.share').onclick=e=>{e.currentTarget.classList.add('pressed');setTimeout(()=>location.href='背锅火腿分享页.html',180)};

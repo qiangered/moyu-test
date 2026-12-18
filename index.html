@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>封面</title>
+  
+<link rel="stylesheet" href="css/封面.css">
+</head>
+<body>
+  <main class="page">
+    <img class="artwork" src="assets/svg/封面.svg" width="375" height="812" alt="封面">
+    <svg class="character-motion" viewBox="0 0 375 812" aria-hidden="true">
+      <defs>
+        <pattern id="character-pattern" patternContentUnits="objectBoundingBox" width="1" height="1">
+          <image href="assets/images/character-base.png?v=2" width="1080" height="1080" preserveAspectRatio="none" transform="scale(.000925926)"></image>
+        </pattern>
+        <clipPath id="eyes-white-clip" clipPathUnits="userSpaceOnUse">
+          <ellipse cx="184" cy="389" rx="19" ry="21"></ellipse>
+          <ellipse cx="229" cy="390" rx="19" ry="21"></ellipse>
+        </clipPath>
+      </defs>
+      <path d="M364 272V596.876H291.805V619H17V272H364Z" fill="url(#character-pattern)"></path>
+      <image class="fish-part" href="assets/svg/fish.svg" x="17" y="272" width="347" height="347" preserveAspectRatio="none"></image>
+      <image class="hand-part" href="assets/svg/hand.svg" x="17" y="272" width="347" height="347" preserveAspectRatio="none"></image>
+      <g clip-path="url(#eyes-white-clip)">
+        <image class="eyes-part" href="assets/svg/eyes.svg" x="17" y="272" width="347" height="347" preserveAspectRatio="none"></image>
+      </g>
+    </svg>
+    <span class="character-effects" aria-hidden="true">
+      <span class="steam"><i></i><i></i><i></i></span>
+    </span>
+    <svg class="arrow-object" viewBox="0 0 375 812" aria-hidden="true">
+      <defs><pattern id="arrow-pattern" patternContentUnits="objectBoundingBox" width="1" height="1"><image href="assets/images/封面箭头.png" width="433" height="577" preserveAspectRatio="none" transform="matrix(.00869565 0 0 .00900901 -.156522 -1.18018)"></image></pattern></defs>
+      <rect x="260.852" y="669.769" width="82.3678" height="79.5028" transform="rotate(-29.3624 260.852 669.769)" fill="url(#arrow-pattern)"></rect>
+    </svg>
+    <a class="next-link" href="题1.html" aria-label="进入题1" title="进入题1"></a>
+  </main>
+  
+<script src="js/封面.js"></script>
+</body>
+</html>

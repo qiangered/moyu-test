@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>昵称页</title>
+  
+<link rel="stylesheet" href="css/昵称页.css">
+</head>
+<body>
+  <main class="page">
+    <img class="artwork" src="assets/svg/昵称页.svg" width="375" height="812" alt="昵称页">
+    <form id="result-form">
+      <input class="name-input" id="nickname" name="nickname" type="text" maxlength="20" autocomplete="name" placeholder="请输入你的名字" aria-label="请输入你的名字">
+      <button class="generate" type="submit" aria-label="生成结果"></button>
+      <p class="error" id="error" role="alert"></p>
+    </form>
+    <button class="previous" type="button" aria-label="返回题5"></button>
+  </main>
+  
+<script src="js/昵称页.js"></script>
+</body>
+</html>
